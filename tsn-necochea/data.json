@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:58:51.039Z",
+  "updated_at": "2026-12-06T15:59:53.880Z",
   "slug": "tsn-necochea",
   "domain": "tsnnecochea.com.ar",
   "displayName": "TSN Necochea",
@@ -12,7 +12,7 @@
   "grossEcpm": {
     "platformShare": 0.2
   },
-  "range_days": 108,
+  "range_days": 109,
   "daily": [
     {
       "date": "2026-08-19",
@@ -769,13 +769,20 @@
       "impression": 5506,
       "revenue": 2.7894177009999996,
       "ecpm": 0.5066141847075917
+    },
+    {
+      "date": "2026-12-05",
+      "inventory": 3808,
+      "impression": 4166,
+      "revenue": 2.665885334,
+      "ecpm": 0.6399148665386463
     }
   ],
   "totals": {
-    "inventory": 475642,
-    "impression": 491384,
-    "revenue": 286.59202894000003,
-    "rpm": 0.6025372631937467,
-    "fillrate": 103.30963203417696
+    "inventory": 479450,
+    "impression": 495550,
+    "revenue": 289.25791427400003,
+    "rpm": 0.6033119496798416,
+    "fillrate": 103.35801439149024
   }
 }

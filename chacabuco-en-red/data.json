@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:58:51.037Z",
+  "updated_at": "2026-12-06T15:59:53.879Z",
   "slug": "chacabuco-en-red",
   "domain": "chacabucoenred.com",
   "displayName": "Chacabuco en Red",
@@ -9,7 +9,7 @@
     "file": "chacabuco-logo.png"
   },
   "grossEcpm": null,
-  "range_days": 146,
+  "range_days": 147,
   "daily": [
     {
       "date": "2026-07-12",
@@ -1028,6 +1028,13 @@
     },
     {
       "date": "2026-12-04",
+      "inventory": 0,
+      "impression": 0,
+      "revenue": 0,
+      "ecpm": 0
+    },
+    {
+      "date": "2026-12-05",
       "inventory": 0,
       "impression": 0,
       "revenue": 0,
