@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:52:14.794Z",
+  "updated_at": "2026-12-10T23:38:15.511Z",
   "slug": "el-libertador",
   "domain": "diarioellibertador.com.ar",
   "displayName": "El Libertador de Corrientes",
@@ -10,7 +10,7 @@
     "height": 64
   },
   "grossEcpm": null,
-  "range_days": 93,
+  "range_days": 94,
   "daily": [
     {
       "date": "2026-09-07",
@@ -662,13 +662,20 @@
       "impression": 2492,
       "revenue": 1.3861588400000002,
       "ecpm": 0.5562435152487962
+    },
+    {
+      "date": "2026-12-09",
+      "inventory": 2454,
+      "impression": 1828,
+      "revenue": 0.7453833999999999,
+      "ecpm": 0.40775897155361046
     }
   ],
   "totals": {
-    "inventory": 142326,
-    "impression": 136648,
-    "revenue": 65.47210263999997,
-    "rpm": 0.46001505445245405,
-    "fillrate": 96.01056728918117
+    "inventory": 144780,
+    "impression": 138476,
+    "revenue": 66.21748603999997,
+    "rpm": 0.4573662525210662,
+    "fillrate": 95.64580743196575
   }
 }
