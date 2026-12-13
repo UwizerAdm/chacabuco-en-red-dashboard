@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:48:16.609Z",
+  "updated_at": "2026-12-13T22:22:58.978Z",
   "slug": "la-hora",
   "domain": "lahora.com.ec",
   "displayName": "La Hora",
@@ -10,7 +10,7 @@
     "height": 64
   },
   "grossEcpm": null,
-  "range_days": 115,
+  "range_days": 116,
   "daily": [
     {
       "date": "2026-08-19",
@@ -816,13 +816,20 @@
       "impression": 35,
       "revenue": 0.018574044999999997,
       "ecpm": 0.5306869999999999
+    },
+    {
+      "date": "2026-12-12",
+      "inventory": 12686,
+      "impression": 120,
+      "revenue": 0.07950817,
+      "ecpm": 0.6625680833333333
     }
   ],
   "totals": {
-    "inventory": 544188,
-    "impression": 431043,
-    "revenue": 307.0324574299999,
-    "rpm": 0.5642029177967907,
-    "fillrate": 79.20847207215154
+    "inventory": 556874,
+    "impression": 431163,
+    "revenue": 307.1119655999999,
+    "rpm": 0.5514927355200636,
+    "fillrate": 77.42559358131282
   }
 }
