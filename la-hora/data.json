@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:52:12.627Z",
+  "updated_at": "2026-12-18T13:28:51.650Z",
   "slug": "la-hora",
   "domain": "lahora.com.ec",
   "displayName": "La Hora",
@@ -10,7 +10,7 @@
     "height": 64
   },
   "grossEcpm": null,
-  "range_days": 120,
+  "range_days": 121,
   "daily": [
     {
       "date": "2026-08-19",
@@ -847,6 +847,13 @@
     },
     {
       "date": "2026-12-16",
+      "inventory": 0,
+      "impression": 0,
+      "revenue": 0,
+      "ecpm": 0
+    },
+    {
+      "date": "2026-12-17",
       "inventory": 0,
       "impression": 0,
       "revenue": 0,
