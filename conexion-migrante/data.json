@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:04:50.830Z",
+  "updated_at": "2026-12-28T17:21:01.971Z",
   "slug": "conexion-migrante",
   "domain": "conexionmigrante.com",
   "displayName": "Conexión Migrante",
@@ -10,7 +10,7 @@
     "height": 64
   },
   "grossEcpm": null,
-  "range_days": 130,
+  "range_days": 131,
   "daily": [
     {
       "date": "2026-08-19",
@@ -921,13 +921,20 @@
       "impression": 469,
       "revenue": 0.45147374999999995,
       "ecpm": 0.9626305970149254
+    },
+    {
+      "date": "2026-12-27",
+      "inventory": 3331,
+      "impression": 376,
+      "revenue": 0.35518580999999994,
+      "ecpm": 0.9446431117021276
     }
   ],
   "totals": {
-    "inventory": 197961,
-    "impression": 131094,
-    "revenue": 169.32458851,
-    "rpm": 0.8553431661286819,
-    "fillrate": 66.22213466288814
+    "inventory": 201292,
+    "impression": 131470,
+    "revenue": 169.67977432,
+    "rpm": 0.8429533926832661,
+    "fillrate": 65.3130775192258
   }
 }
